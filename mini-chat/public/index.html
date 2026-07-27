@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Mini Chat</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="chat-app">
+    <header class="chat-header">
+      <div class="chat-header-title">
+        <h1>Mini Chat</h1>
+        <span id="connection-status" class="connection-status offline">Connecting…</span>
+      </div>
+      <div id="user-count" class="user-count">0 online</div>
+    </header>
+
+    <main id="message-list" class="message-list" aria-live="polite"></main>
+
+    <div id="typing-indicator" class="typing-indicator"></div>
+
+    <form id="message-form" class="message-form">
+      <input
+        id="message-input"
+        class="message-input"
+        type="text"
+        maxlength="1000"
+        placeholder="Type a message…"
+        autocomplete="off"
+      />
+      <button id="send-button" class="send-button" type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/client.js"></script>
+</body>
+</html>
