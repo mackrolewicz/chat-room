@@ -131,6 +131,11 @@ body {
   color: var(--muted);
   margin-bottom: 2px;
   padding: 0 4px;
+  opacity: 0;
+}
+
+.message-row:hover .message-meta {
+  opacity: 1;
 }
 
 .message-bubble {
